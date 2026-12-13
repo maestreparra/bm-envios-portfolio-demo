@@ -1,0 +1,270 @@
+{
+  "meta": {
+    "home": {
+      "title": "BM Envíos | Envíos desde Estados Unidos a Venezuela, Colombia y Costa Rica",
+      "description": "Envía desde Estados Unidos a Venezuela, Colombia y Costa Rica. Cotiza tu envío o crea tu casillero en Miami con atención en español e inglés."
+    }
+  },
+  "skipLink": "Saltar al contenido principal",
+  "navigation": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "countries": "Países",
+    "howItWorks": "Cómo funciona",
+    "about": "Nosotros",
+    "faq": "Preguntas frecuentes",
+    "contact": "Contacto",
+    "ariaLabel": "Navegación principal",
+    "openMenu": "Abrir menú de navegación",
+    "closeMenu": "Cerrar menú",
+    "drawerLabel": "Menú de navegación",
+    "mainPages": "Páginas principales"
+  },
+  "languageSelector": {
+    "label": "Cambiar idioma",
+    "es": "Español",
+    "en": "English"
+  },
+  "languageDialog": {
+    "headingEs": "Elige tu idioma",
+    "headingEn": "Choose your language",
+    "descriptionEs": "Selecciona el idioma en el que deseas navegar.",
+    "descriptionEn": "Select the language you want to use.",
+    "footerNoteEs": "Podrás cambiarlo después desde el menú.",
+    "footerNoteEn": "You can change it later from the menu.",
+    "closeAriaLabel": "Cerrar selector de idioma",
+    "groupAriaLabel": "Selección de idioma",
+    "optionEsAriaLabel": "Español (ES)",
+    "optionEnAriaLabel": "English (EN)"
+  },
+  "actions": {
+    "quoteMyShipment": "Cotizar mi envío",
+    "createMailbox": "Crear mi casillero",
+    "requestQuote": "Cotizar envío",
+    "seeService": "Ver servicio",
+    "seeServices": "Ver servicios",
+    "seeDestination": "Ver destino",
+    "howItWorks": "Cómo funciona",
+    "learnMore": "Conocer más",
+    "exploreTopic": "Explorar tema",
+    "requestServiceQuote": "Cotizar este servicio",
+    "talkToAdvisor": "Hablar con un asesor"
+  },
+  "breadcrumbs": {
+    "ariaLabel": "Ruta de navegación",
+    "airFreight": "Carga aérea",
+    "oceanFreight": "Carga marítima",
+    "doorToDoor": "Puerta a puerta",
+    "mailbox": "Casillero en Miami",
+    "consolidationStorage": "Consolidación y almacén",
+    "domesticGroundFreight": "Carga terrestre",
+    "personalShopper": "Personal shopper",
+    "countryVenezuela": "Venezuela",
+    "countryColombia": "Colombia",
+    "countryCostaRica": "Costa Rica",
+    "quote": "Cotizar",
+    "contact": "Contacto",
+    "registration": "Registro de casillero",
+    "privacy": "Aviso de privacidad",
+    "terms": "Aviso de términos"
+  },
+  "hero": {
+    "eyebrow": "Envíos desde Estados Unidos",
+    "heading": "Envía desde Estados Unidos a Venezuela, Colombia y Costa Rica",
+    "body": "Conoce nuestras opciones de envío, casillero y entrega según tu destino, con atención por WhatsApp, SMS o llamada."
+  },
+  "storeLogoStrip": {
+    "headingShort": "Compra donde prefieras",
+    "headingFull": "Compra en tus tiendas favoritas",
+    "disclaimer": "Los nombres y logotipos de tiendas son marcas de sus respectivos propietarios. BM Envíos no tiene afiliación oficial con ninguna de estas tiendas."
+  },
+  "trust": {
+    "heading": "Por qué enviar con BM Envíos",
+    "coverage": {
+      "title": "Cobertura en tres destinos",
+      "body": "Servicio aéreo, marítimo y puerta a puerta hacia Venezuela, Colombia y Costa Rica."
+    },
+    "mailbox": {
+      "title": "Casillero propio en Miami",
+      "body": "Recibe tus compras en línea con una dirección de casillero a tu nombre."
+    },
+    "support": {
+      "title": "Atención en español e inglés",
+      "body": "Soporte bilingüe por WhatsApp, SMS o llamada durante el proceso de envío."
+    }
+  },
+  "process": {
+    "heading": "Tu envío en tres pasos",
+    "quote-or-mailbox": {
+      "title": "Cotiza o crea tu casillero",
+      "description": "Selecciona el servicio y destino que necesitas."
+    },
+    "ship-to-miami": {
+      "title": "Envía tus compras o carga a Miami",
+      "description": "Identifica tus paquetes con los datos de tu casillero."
+    },
+    "dispatch-and-delivery": {
+      "title": "Coordinamos el despacho y la entrega",
+      "description": "Consulta la modalidad disponible para tu destino."
+    }
+  },
+  "services": {
+    "heading": "Elige cómo quieres enviar",
+    "air": {
+      "title": "Carga aérea",
+      "description": "Envía tus compras o carga por vía aérea.",
+      "note": "Cobertura disponible según destino."
+    },
+    "ocean": {
+      "title": "Carga marítima",
+      "description": "Una alternativa para cargas que requieren transporte marítimo.",
+      "note": "Condiciones disponibles según destino."
+    },
+    "door": {
+      "title": "Puerta a puerta",
+      "description": "Coordina el envío y la entrega según tu destino.",
+      "note": "Disponibilidad según área de entrega."
+    }
+  },
+  "countries": {
+    "heading": "¿A dónde quieres enviar?",
+    "venezuela": {
+      "description": "Explora servicios y requisitos para enviar a Venezuela.",
+      "note": "Servicios y requisitos según destino."
+    },
+    "colombia": {
+      "description": "Explora servicios y requisitos para enviar a Colombia.",
+      "note": "Servicios y requisitos según destino."
+    },
+    "costa-rica": {
+      "description": "Explora servicios y requisitos para enviar a Costa Rica.",
+      "note": "Servicios y requisitos según destino."
+    }
+  },
+  "mailbox": {
+    "heading": "Compra online y recibe con tu casillero en Miami",
+    "body": "Recibe tus compras, identifica tus paquetes y conoce las condiciones de almacenamiento y consolidación antes de registrarte.",
+    "note": "Consulta términos y condiciones vigentes antes de registrarte."
+  },
+  "faq": {
+    "heading": "Preguntas frecuentes",
+    "faq-1": {
+      "q": "¿Cómo creo un casillero?",
+      "a": "Regístrate en línea con tus datos básicos para obtener una dirección de casillero en Miami; con ella puedes identificar tus compras y envíos."
+    },
+    "faq-2": {
+      "q": "¿Qué servicios están disponibles para mi destino?",
+      "a": "Los servicios disponibles varían según el país de destino. Consulta la sección de países para conocer las opciones vigentes para Venezuela, Colombia y Costa Rica."
+    },
+    "faq-3": {
+      "q": "¿Cómo se calculan los costos de envío?",
+      "a": "Los costos se calculan según el peso, las dimensiones y el destino del envío. Solicita una cotización para conocer el valor exacto de tu caso."
+    },
+    "faq-4": {
+      "q": "¿Qué artículos están restringidos o prohibidos?",
+      "a": "Existen artículos restringidos o prohibidos según normativas de aduana y del país de destino. Contáctanos para validar tu caso específico antes de enviar."
+    },
+    "faq-5": {
+      "q": "¿Está disponible la entrega puerta a puerta?",
+      "a": "La entrega puerta a puerta está disponible según el destino. Consulta la cobertura vigente para tu país al momento de cotizar."
+    }
+  },
+  "ctaBand": {
+    "heading": "Cuéntanos qué necesitas enviar",
+    "body": "Cotiza tu envío o crea tu casillero según tu próximo paso."
+  },
+  "footer": {
+    "services": {
+      "heading": "Servicios",
+      "shipping": "Envíos",
+      "mailbox": "Casillero",
+      "shopper": "Personal shopper"
+    },
+    "help": {
+      "heading": "Ayuda",
+      "faq": "Preguntas frecuentes"
+    },
+    "destinations": {
+      "heading": "Destinos"
+    },
+    "company": {
+      "heading": "Empresa"
+    },
+    "tagline": "Envíos desde Estados Unidos a Venezuela, Colombia y Costa Rica.",
+    "legal": "© BM Envíos · Todos los derechos reservados"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "body": "La página que buscas no existe o todavía no ha sido publicada.",
+    "backHome": "Volver al inicio"
+  },
+  "forms": {
+    "disclosure": "Demostración de portafolio. La información que escribas se utiliza únicamente para probar esta interacción en tu navegador. No se envía, almacena ni crea una solicitud real.",
+    "acknowledgement": "Entiendo que esta demostración no envía ni almacena mis datos.",
+    "success": {
+      "heading": "Demostración completada",
+      "body": "Demostración completada. No se envió ni almacenó información y no se creó una solicitud, cotización o casillero real.",
+      "resetAction": "Probar de nuevo"
+    },
+    "error": {
+      "summary": "Revisa los siguientes campos",
+      "submission": "No se pudo completar la demostración local. Puedes intentarlo de nuevo; no se envió ni almacenó ninguna información.",
+      "retryAction": "Intentar de nuevo"
+    },
+    "actions": {
+      "submit": "Probar la demostración",
+      "submitting": "Procesando localmente…"
+    },
+    "contactDisclosure": "Los canales oficiales de contacto no se incluyen en esta demostración de portafolio. Puedes probar el formulario local sin enviar ni almacenar información.",
+    "fields": {
+      "fullName": { "label": "Nombre completo" },
+      "phone": { "label": "Teléfono o WhatsApp" },
+      "email": { "label": "Correo electrónico" },
+      "destinationCountry": { "label": "País de destino" },
+      "countryOfResidence": { "label": "País de residencia" },
+      "serviceInterest": { "label": "Servicio de interés" },
+      "message": { "label": "Mensaje" },
+      "city": { "label": "Ciudad" },
+      "address": { "label": "Dirección" },
+      "referencePoint": { "label": "Punto de referencia" },
+      "optionalSuffix": " (opcional)"
+    },
+    "options": {
+      "countries": {
+        "venezuela": "Venezuela",
+        "colombia": "Colombia",
+        "costa_rica": "Costa Rica"
+      },
+      "services": {
+        "air_freight": "Carga aérea",
+        "ocean_freight": "Carga marítima",
+        "door_to_door": "Puerta a puerta",
+        "mailbox": "Casillero en Miami",
+        "consolidation_storage": "Consolidación y almacén",
+        "domestic_ground_freight": "Carga terrestre",
+        "personal_shopper": "Personal shopper"
+      }
+    },
+    "errors": {
+      "required": "Este campo es obligatorio.",
+      "tooShort": "Este campo es demasiado corto.",
+      "tooLong": "Este campo es demasiado largo.",
+      "invalidPhone": "Ingresa un teléfono válido.",
+      "invalidEmail": "Ingresa un correo electrónico válido.",
+      "invalidOption": "Selecciona una opción de la lista.",
+      "mustAcknowledge": "Debes confirmar que entiendes esta demostración."
+    },
+    "quote": {
+      "ariaLabel": "Formulario de demostración de cotización"
+    },
+    "contact": {
+      "ariaLabel": "Formulario de demostración de contacto"
+    },
+    "registration": {
+      "ariaLabel": "Formulario de demostración de registro de casillero"
+    }
+  },
+  "legal": {
+    "portfolioLabel": "Demostración de portafolio"
+  }
+}

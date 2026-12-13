@@ -1,0 +1,60 @@
+name: CI
+
+# Runs on every pull request and every push to the repository's default
+# branch. This workflow only installs, lints, type-checks, tests, and
+# builds the application locally on the runner. It sets no secrets,
+# performs no application integration, credential-dependent publishing, or
+# deployment step, and does not enable search-engine indexing
+# (SITE_INDEXABLE is intentionally left unset).
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  test:
+    name: Install, lint, typecheck, test, build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # Pinned exact pnpm version -- no ambiguity, matches the version
+      # declared in package.json's packageManager field.
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.20.0
+
+      # actions/setup-node's built-in pnpm cache requires pnpm to already
+      # be on PATH, hence pnpm/action-setup runs first.
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.22.3
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: Unit tests
+        run: pnpm test -- --run
+
+      - name: Build
+        run: pnpm build
+
+      - name: Install Playwright Chromium
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: End-to-end tests
+        run: pnpm test:e2e
+        env:
+          CI: "1"

@@ -1,0 +1,270 @@
+{
+  "meta": {
+    "home": {
+      "title": "BM Envios | Shipping from the United States to Venezuela, Colombia, and Costa Rica",
+      "description": "Ship from the United States to Venezuela, Colombia, and Costa Rica. Quote your shipment or create your Miami mailbox with support in English and Spanish."
+    }
+  },
+  "skipLink": "Skip to main content",
+  "navigation": {
+    "home": "Home",
+    "services": "Services",
+    "countries": "Countries",
+    "howItWorks": "How It Works",
+    "about": "About Us",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "ariaLabel": "Main navigation",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close menu",
+    "drawerLabel": "Navigation menu",
+    "mainPages": "Main pages"
+  },
+  "languageSelector": {
+    "label": "Change language",
+    "es": "Español",
+    "en": "English"
+  },
+  "languageDialog": {
+    "headingEs": "Elige tu idioma",
+    "headingEn": "Choose your language",
+    "descriptionEs": "Selecciona el idioma en el que deseas navegar.",
+    "descriptionEn": "Select the language you want to use.",
+    "footerNoteEs": "Podrás cambiarlo después desde el menú.",
+    "footerNoteEn": "You can change it later from the menu.",
+    "closeAriaLabel": "Close language selector",
+    "groupAriaLabel": "Language selection",
+    "optionEsAriaLabel": "Español (ES)",
+    "optionEnAriaLabel": "English (EN)"
+  },
+  "actions": {
+    "quoteMyShipment": "Quote my shipment",
+    "createMailbox": "Create my mailbox",
+    "requestQuote": "Get a Quote",
+    "seeService": "See service",
+    "seeServices": "See services",
+    "seeDestination": "See destination",
+    "howItWorks": "How It Works",
+    "learnMore": "Learn more",
+    "exploreTopic": "Explore topic",
+    "requestServiceQuote": "Get a quote for this service",
+    "talkToAdvisor": "Talk to an advisor"
+  },
+  "breadcrumbs": {
+    "ariaLabel": "Breadcrumb",
+    "airFreight": "Air Freight",
+    "oceanFreight": "Ocean Freight",
+    "doorToDoor": "Door to Door",
+    "mailbox": "Miami Mailbox",
+    "consolidationStorage": "Consolidation & Storage",
+    "domesticGroundFreight": "Domestic Ground Freight",
+    "personalShopper": "Personal Shopper",
+    "countryVenezuela": "Venezuela",
+    "countryColombia": "Colombia",
+    "countryCostaRica": "Costa Rica",
+    "quote": "Get a quote",
+    "contact": "Contact",
+    "registration": "Mailbox registration",
+    "privacy": "Privacy notice",
+    "terms": "Terms notice"
+  },
+  "hero": {
+    "eyebrow": "Shipping from the United States",
+    "heading": "Ship from the United States to Venezuela, Colombia, and Costa Rica",
+    "body": "Explore our shipping, mailbox, and delivery options for your destination, with support via WhatsApp, SMS, or phone."
+  },
+  "storeLogoStrip": {
+    "headingShort": "Shop wherever you prefer",
+    "headingFull": "Shop at your favorite stores",
+    "disclaimer": "Store names and logos are trademarks of their respective owners. BM Envios has no official affiliation with any of these stores."
+  },
+  "trust": {
+    "heading": "Why ship with BM Envios",
+    "coverage": {
+      "title": "Coverage across three destinations",
+      "body": "Air, ocean, and door-to-door service to Venezuela, Colombia, and Costa Rica."
+    },
+    "mailbox": {
+      "title": "Your own Miami mailbox",
+      "body": "Receive your online purchases with a mailbox address in your name."
+    },
+    "support": {
+      "title": "Support in English and Spanish",
+      "body": "Bilingual support via WhatsApp, SMS, or phone throughout the shipping process."
+    }
+  },
+  "process": {
+    "heading": "Your shipment in three steps",
+    "quote-or-mailbox": {
+      "title": "Quote or create your mailbox",
+      "description": "Select the service and destination you need."
+    },
+    "ship-to-miami": {
+      "title": "Send your purchases or cargo to Miami",
+      "description": "Identify your packages with your mailbox details."
+    },
+    "dispatch-and-delivery": {
+      "title": "We coordinate dispatch and delivery",
+      "description": "Check the available mode for your destination."
+    }
+  },
+  "services": {
+    "heading": "Choose how you want to ship",
+    "air": {
+      "title": "Air freight",
+      "description": "Ship your purchases or cargo by air.",
+      "note": "Coverage available by destination."
+    },
+    "ocean": {
+      "title": "Ocean freight",
+      "description": "An alternative for cargo that requires sea transport.",
+      "note": "Conditions available by destination."
+    },
+    "door": {
+      "title": "Door to door",
+      "description": "Coordinate shipping and delivery for your destination.",
+      "note": "Availability by delivery area."
+    }
+  },
+  "countries": {
+    "heading": "Where do you want to ship?",
+    "venezuela": {
+      "description": "Explore services and requirements for shipping to Venezuela.",
+      "note": "Services and requirements by destination."
+    },
+    "colombia": {
+      "description": "Explore services and requirements for shipping to Colombia.",
+      "note": "Services and requirements by destination."
+    },
+    "costa-rica": {
+      "description": "Explore services and requirements for shipping to Costa Rica.",
+      "note": "Services and requirements by destination."
+    }
+  },
+  "mailbox": {
+    "heading": "Shop online and receive with your Miami mailbox",
+    "body": "Receive your purchases, identify your packages, and learn about storage and consolidation conditions before registering.",
+    "note": "Review current terms and conditions before registering."
+  },
+  "faq": {
+    "heading": "Frequently asked questions",
+    "faq-1": {
+      "q": "How do I create a mailbox?",
+      "a": "Register online with your basic details to get a mailbox address in Miami; use it to identify your purchases and shipments."
+    },
+    "faq-2": {
+      "q": "What services are available for my destination?",
+      "a": "Available services vary by destination country. See the countries section for the current options for Venezuela, Colombia, and Costa Rica."
+    },
+    "faq-3": {
+      "q": "How are shipping costs calculated?",
+      "a": "Costs are calculated based on the weight, dimensions, and destination of the shipment. Request a quote for the exact value of your case."
+    },
+    "faq-4": {
+      "q": "What items are restricted or prohibited?",
+      "a": "Some items are restricted or prohibited under customs regulations and destination-country rules. Contact us to confirm your specific case before shipping."
+    },
+    "faq-5": {
+      "q": "Is door-to-door delivery available?",
+      "a": "Door-to-door delivery is available depending on the destination. Check current coverage for your country when you request a quote."
+    }
+  },
+  "ctaBand": {
+    "heading": "Tell us what you need to ship",
+    "body": "Quote your shipment or create your mailbox for your next step."
+  },
+  "footer": {
+    "services": {
+      "heading": "Services",
+      "shipping": "Shipping",
+      "mailbox": "Mailbox",
+      "shopper": "Personal shopper"
+    },
+    "help": {
+      "heading": "Help",
+      "faq": "FAQ"
+    },
+    "destinations": {
+      "heading": "Destinations"
+    },
+    "company": {
+      "heading": "Company"
+    },
+    "tagline": "Shipping from the United States to Venezuela, Colombia, and Costa Rica.",
+    "legal": "© BM Envios · All rights reserved"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The page you are looking for does not exist or has not been published yet.",
+    "backHome": "Back to home"
+  },
+  "forms": {
+    "disclosure": "Portfolio demonstration. Information entered is used only to test this interaction in your browser. It is not sent or stored and does not create a real request.",
+    "acknowledgement": "I understand that this demonstration does not send or store my data.",
+    "success": {
+      "heading": "Demonstration completed",
+      "body": "Demonstration completed. No information was sent or stored, and no real request, quote, or mailbox was created.",
+      "resetAction": "Try again"
+    },
+    "error": {
+      "summary": "Review the following fields",
+      "submission": "The local demonstration could not be completed. You can try again; no information was sent or stored.",
+      "retryAction": "Try again"
+    },
+    "actions": {
+      "submit": "Try the demonstration",
+      "submitting": "Processing locally…"
+    },
+    "contactDisclosure": "Official contact channels are not included in this portfolio demonstration. You can test the local form without sending or storing information.",
+    "fields": {
+      "fullName": { "label": "Full name" },
+      "phone": { "label": "Phone or WhatsApp" },
+      "email": { "label": "Email address" },
+      "destinationCountry": { "label": "Destination country" },
+      "countryOfResidence": { "label": "Country of residence" },
+      "serviceInterest": { "label": "Service of interest" },
+      "message": { "label": "Message" },
+      "city": { "label": "City" },
+      "address": { "label": "Address" },
+      "referencePoint": { "label": "Reference point" },
+      "optionalSuffix": " (optional)"
+    },
+    "options": {
+      "countries": {
+        "venezuela": "Venezuela",
+        "colombia": "Colombia",
+        "costa_rica": "Costa Rica"
+      },
+      "services": {
+        "air_freight": "Air freight",
+        "ocean_freight": "Ocean freight",
+        "door_to_door": "Door to door",
+        "mailbox": "Miami mailbox",
+        "consolidation_storage": "Consolidation and storage",
+        "domestic_ground_freight": "Domestic ground freight",
+        "personal_shopper": "Personal shopper"
+      }
+    },
+    "errors": {
+      "required": "This field is required.",
+      "tooShort": "This field is too short.",
+      "tooLong": "This field is too long.",
+      "invalidPhone": "Enter a valid phone number.",
+      "invalidEmail": "Enter a valid email address.",
+      "invalidOption": "Select an option from the list.",
+      "mustAcknowledge": "You must confirm you understand this demonstration."
+    },
+    "quote": {
+      "ariaLabel": "Quote demonstration form"
+    },
+    "contact": {
+      "ariaLabel": "Contact demonstration form"
+    },
+    "registration": {
+      "ariaLabel": "Mailbox registration demonstration form"
+    }
+  },
+  "legal": {
+    "portfolioLabel": "Portfolio demonstration"
+  }
+}

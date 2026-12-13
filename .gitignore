@@ -1,0 +1,20 @@
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+playwright-report/
+test-results/
+.env*.local
+
+# Public-repository exclusions: internal planning history and
+# transient evidence stay on disk for the project's own record-keeping but
+# are never published. docs/screenshots/** is intentionally NOT excluded --
+# those are the curated, published portfolio images.
+.DS_Store
+.env*
+!.env.example
+/evidence/
+/playwright-report/
+/test-results/
